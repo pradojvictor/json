@@ -1,0 +1,248 @@
+{
+  "hora": "18/03/2026",
+  "medicamentos": [
+    {
+      "id": 0,
+      "name": "Ácido Valpróico 250mg",
+      "status": 0,
+      "namefantasiaone": "Ácido Valpróico 250mg",
+      "namefantasiatwo": "Depakene",
+      "dosagem": "250mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 1,
+      "name": "Amitryl 25mg",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "25mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 2,
+      "name": "Biperideno 2mg",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "2mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 3,
+      "name": "Carbonato de Lítio 300mg",
+      "status": 0,
+      "namefantasiaone": "Lítio",
+      "namefantasiatwo": "",
+      "dosagem": "300mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 4,
+      "name": "Clonazepam 2mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "2mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 5,
+      "name": "Clonazepam 2,5mg/ml",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "2,5mg/ml",
+      "tipo": "líquido"
+    },
+    {
+      "id": 6,
+      "name": "Carbamazepina 200mg",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "200mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 7,
+      "name": "Carbamazepina 20mg/ml",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "20mg/ml",
+      "tipo": "líquido"
+    },
+    {
+      "id": 8,
+      "name": "Clomipramina 25mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "25mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 9,
+      "name": "Clorpromazina 25mg",
+      "status": 1,
+      "namefantasiaone": "Clorpromazina 25mg",
+      "namefantasiatwo": "longactil 25mg",
+      "dosagem": "25mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 10,
+      "name": "Clorpromazina 100mg",
+      "status": 1,
+      "namefantasiaone": "Clorpromazina 100mg",
+      "namefantasiatwo": "longactil 100mg",
+      "dosagem": "100mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 11,
+      "name": "Diazepam 5mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "5mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 12,
+      "name": "Fenobarbital 100mg",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "100mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 13,
+      "name": "Fluoxetina 20mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "20mg",
+      "tipo": "cápsula"
+    },
+    {
+      "id": 14,
+      "name": "Fenitoína 100mg",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "100mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 15,
+      "name": "Haldol 1mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "1mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 16,
+      "name": "Haldol decanoato 50mg/ml injetável",
+      "status": 1,
+      "namefantasiaone": "Haldol decanoato 50mg/ml injetável",
+      "namefantasiatwo": "Haldol Decanoato 50mg/ml",
+      "dosagem": "50mg/ml",
+      "tipo": "injetável"
+    },
+    {
+      "id": 17,
+      "name": "Haldol 5mg",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "5mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 18,
+      "name": "Haldol gotas",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "mg/ml",
+      "tipo": "líquido"
+    },
+        {
+      "id": 19,
+      "name": "Haloperidol Injetável 5mg/ml",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "5mg/ml",
+      "tipo": "Injetável"
+    },
+    {
+      "id": 20,
+      "name": "Prometazina injetavel",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "mg",
+      "tipo": "injetavel"
+    },
+    {
+      "id": 21,
+      "name": "Prometazina 25mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "25mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 22,
+      "name": "Risperidona 2mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "2mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 23,
+      "name": "Tiamina 300mg",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "300mg",
+      "tipo": "comprimido"
+    },
+    {
+      "id": 24,
+      "name": "Valproato de sódio 50mg/ml",
+      "status": 0,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "50mg/ml",
+      "tipo": "líquido"
+    },
+    {
+      "id": 25,
+      "name": "Flufenazina Injetável 25mg/ml",
+      "status": 1,
+      "namefantasiaone": "",
+      "namefantasiatwo": "",
+      "dosagem": "25mg/ml",
+      "tipo": "injetavel"
+    },
+    {
+      "id": 26,
+      "name": "levozine 25mg",
+      "status": 1,
+      "namefantasiaone": "Neozine 25mg",
+      "namefantasiatwo": "levomepromazina 25mg",
+      "dosagem": "25mg",
+      "tipo": "comprimido"
+    }
+  ]
+}
